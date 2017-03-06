@@ -26,7 +26,9 @@ Welcome to the TTOS0200HT wiki!
 * class Kirjautuminen
 * class Harjoitusohjelma
 * class Harjoite
-* class Liike : Harjoite
+* class Liike1 : Harjoite
+* class Liike2 : Harjoite
+* jne
 * class Kalenteri
 
 ##<a href="https://github.com/reapercage/TTOS0200HT/blob/master/paperimockup.docx?raw=true">"Teksti-mockup"</a>
