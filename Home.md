@@ -2,6 +2,9 @@ Welcome to the TTOS0200HT wiki!
 
 # Harjoitustyösuunnitelma
 
+###Tietoa tekijöistä
+<p>Juhani Viinikainen, amk-opiskelija</p>
+
 ###Sovelluksen yleiskuvaus
 <p>Sovelluksella voi luoda henkilökohtaisen kuntosaliohjelman, seurata ohjelman etenemistä ja merkitä ylös tehdyt harjoitteet.</p>
 
@@ -18,9 +21,6 @@ Welcome to the TTOS0200HT wiki!
 * Harjoitusohjelmien luominen ja muokkaus
 * Tehtyjen harjotteiden merkitseminen
 * (tilastot, ehkä)
-
-###Tietoa tekijöistä
-<p>Juhani Viinikainen, amk-opiskelija</p>
 
 ###Rakennekaavio
 * class Kirjautuminen
