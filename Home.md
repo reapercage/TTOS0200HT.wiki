@@ -23,6 +23,7 @@ Welcome to the TTOS0200HT wiki!
 <p>Juhani Viinikainen, amk-opiskelija</p>
 
 ###Rakennekaavio
+* class Harjoitusohjelma
 * class Harjoite
 * class Liike : Harjoite
 
