@@ -18,7 +18,7 @@ Welcome to the TTOS0200HT wiki!
 * Kirjautuminen, tunnuksen luominen
 * Päivänäkymä
 * Kalenterinäkymä
-* Harjoitusohjelmien luominen ja muokkaus
+* Harjoitusohjelmien luominen, muokkaus ja valitseminen
 * Tehtyjen harjotteiden merkitseminen
 * (tilastot, ehkä)
 
