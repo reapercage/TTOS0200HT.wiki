@@ -11,4 +11,7 @@ Welcome to the TTOS0200HT wiki!
 ###Käyttöympäristö ja käytetyt teknologiat
 <p>Windows</p>
 
+###Tietoa tekijöistä
+<p>Juhani Viinikainen, amk-opiskelija</p>
+
 ##<a href="https://github.com/reapercage/TTOS0200HT/blob/master/paperimockup.docx?raw=true">"Teksti-mockup"</a>
