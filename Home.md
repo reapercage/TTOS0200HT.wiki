@@ -11,6 +11,14 @@ Welcome to the TTOS0200HT wiki!
 ###Käyttöympäristö ja käytetyt teknologiat
 <p>Windows</p>
 
+###Lista toteutettavista toiminnoista (käyttäjän näkökulmasta)
+* Kirjautuminen, tunnuksen luominen
+* Päivänäkymä
+* Kalenterinäkymä
+* Harjoitusohjelmien luominen ja muokkaus
+* Tehtyjen harjotteiden merkitseminen
+* (tilastot, ehkä)
+
 ###Tietoa tekijöistä
 <p>Juhani Viinikainen, amk-opiskelija</p>
 
